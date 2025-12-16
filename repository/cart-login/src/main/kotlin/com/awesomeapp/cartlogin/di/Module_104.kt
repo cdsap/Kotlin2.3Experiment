@@ -1,0 +1,70 @@
+package com.awesomeapp.cartlogin.di
+
+import dagger.Module
+import dagger.Provides
+import dagger.hilt.InstallIn
+import dagger.hilt.components.SingletonComponent
+import javax.inject.Singleton
+import com.awesomeapp.cartlogin.Viewmodel104_1
+import com.awesomeapp.cartlogin.Activity104_2
+import com.awesomeapp.cartlogin.Activity104_3
+import com.awesomeapp.cartlogin.Fragment104_4
+import com.awesomeapp.cartlogin.Repository104_5
+import com.awesomeapp.contactlogin.Api100_6
+import com.awesomeapp.podcastcontact.Api92_6
+import com.awesomeapp.weathercontact.Api88_6
+import com.awesomeapp.analyticscontact.Api72_6
+import com.awesomeapp.metriccontact.Api76_6
+import com.awesomeapp.mediacontact.Api96_6
+import com.awesomeapp.cartlogin.Api104_6
+import com.awesomeapp.cartlogin.Model104_8
+import com.awesomeapp.cartlogin.Model104_9
+import com.awesomeapp.cartlogin.Activity104_10
+import com.awesomeapp.cartlogin.Model104_12
+import com.awesomeapp.cartlogin.Activity104_13
+import com.awesomeapp.cartlogin.Model104_15
+import com.awesomeapp.cartlogin.Activity104_16
+import com.awesomeapp.cartlogin.Model104_18
+import com.awesomeapp.cartlogin.Activity104_19
+import com.awesomeapp.cartlogin.Model104_21
+import com.awesomeapp.cartlogin.Activity104_22
+import com.awesomeapp.cartlogin.Model104_24
+import com.awesomeapp.cartlogin.Activity104_25
+import com.awesomeapp.cartlogin.Model104_27
+import com.awesomeapp.cartlogin.Activity104_28
+import com.awesomeapp.cartlogin.Model104_30
+import com.awesomeapp.cartlogin.Activity104_31
+import com.awesomeapp.cartlogin.Model104_33
+import com.awesomeapp.cartlogin.Activity104_34
+import com.awesomeapp.cartlogin.Model104_36
+import com.awesomeapp.cartlogin.Activity104_37
+import com.awesomeapp.cartlogin.Model104_39
+import com.awesomeapp.cartlogin.Activity104_40
+
+@Module
+@InstallIn(SingletonComponent::class)
+object Module_104 {
+    @Provides
+    @Singleton
+    fun provideRepository104_5(
+        api0: Api100_6 = Api100_6(),
+        api1: Api92_6 = Api92_6(),
+        api2: Api88_6 = Api88_6(),
+        api3: Api72_6 = Api72_6(),
+        api4: Api76_6 = Api76_6(),
+        api5: Api96_6 = Api96_6()
+    ): Repository104_5 {
+        return Repository104_5(api0, 
+        api1, 
+        api2, 
+        api3, 
+        api4, 
+        api5)
+    }
+
+    @Provides
+    @Singleton
+    fun provideApi104_6(): Api104_6 {
+        return Api104_6()
+    }
+}
